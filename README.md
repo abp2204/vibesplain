@@ -190,6 +190,15 @@ npm run release
 
 ---
 
+## Next improvements
+
+- **Hosted demo dossier.** Publish a dossier generated from a well-known open source repository so people can see the output before installing anything.
+- **More languages.** Add C#, Ruby and PHP grammars to the current TypeScript, JavaScript, Python, Go, Rust and Java support.
+- **Dossier diffs.** Compare two dossiers across commits and show which load-bearing files changed and which decision cards went stale.
+- **CI mode.** Run the scan in a GitHub Action and comment on a pull request when it touches a high-gravity file.
+
+---
+
 ## License
 
 [MIT](LICENSE)
